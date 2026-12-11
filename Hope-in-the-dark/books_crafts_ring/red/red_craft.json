@@ -1,0 +1,56 @@
+[
+
+  {
+  "type": "recipe",
+  "result": "redriderbook",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "1 h",
+  "book_learn": [ [ "recipe_maguca_red", 7 ] ],
+  "components":
+  [
+    [ [ "paper", 60 ] ],
+    [ [ "meguca_plate", 2 ] ],
+    [ [ "crystallized_mana", 200 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "magic_bridle",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "120 h",
+  "book_learn": [ [ "recipe_maguca_red", 7 ] ],
+  "components":
+  [
+    [ [ "horse_tack", 1 ] ],
+    [ [ "meguca_plate", 20 ] ],
+    [ [ "crystallized_mana", 100 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "magic_feed",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "24 h",
+  "book_learn": [ [ "recipe_maguca_red", 7 ] ],
+  "components":
+  [
+    [ [ "straw_pile", 1 ] ],
+    [ [ "crystallized_mana", 5 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  }
+
+]

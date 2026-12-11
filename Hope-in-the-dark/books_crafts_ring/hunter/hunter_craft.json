@@ -1,0 +1,146 @@
+[
+
+  {
+  "type": "recipe",
+  "result": "manual_style_dragonslayer",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "1 h",
+  "book_learn": [ [ "recipe_maguca_hunter", 7 ] ],
+  "components":
+  [
+    [ [ "paper", 60 ] ],
+    [ [ "meguca_plate", 2 ] ],
+    [ [ "crystallized_mana", 200 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "meguca_hunter_ring",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "35 h",
+  "book_learn": [ [ "recipe_maguca_hunter", 7 ] ],
+  "components":
+  [
+    [ [ "meguca_plate", 1 ] ],
+    [ [ "crystallized_mana", 300 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+    
+  {
+  "type": "recipe",
+  "result": "zweihander_meguca",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "35 h",
+  "book_learn": [ [ "recipe_maguca_hunter", 7 ] ],
+  "components":
+  [
+    [ [ "zweihander", 1 ] ],
+    [ [ "meguca_plate", 20 ] ],
+    [ [ "crystallized_mana", 100 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "plasma_gun_meguca",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "55 h",
+  "book_learn": [ [ "recipe_maguca_hunter", 7 ] ],
+  "components":
+  [
+    [ [ "plasma_gun", 1 ] ],
+    [ [ "meguca_plate", 20 ] ],
+    [ [ "crystallized_mana", 100 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "power_armor_meguca",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "120 h",
+  "book_learn": [ [ "recipe_maguca_hunter", 7 ] ],
+  "components":
+  [
+    [ [ "power_armor_exo_2", 1 ] ],
+    [ [ "meguca_plate", 50 ] ],
+    [ [ "crystallized_mana", 500 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "power_armor_helmet_meguca",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "45 h",
+  "book_learn": [ [ "recipe_maguca_hunter", 7 ] ],
+  "components":
+  [
+    [ [ "power_armor_helmet_basic", 1 ] ],
+    [ [ "meguca_plate", 20 ] ],
+    [ [ "crystallized_mana", 200 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "power_armor_bscabbard_meguca",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "10 h",
+  "book_learn": [ [ "recipe_maguca_hunter", 7 ] ],
+  "components":
+  [
+    [ [ "power_armor_bscabbard", 1 ] ],
+    [ [ "meguca_plate", 5 ] ],
+    [ [ "crystallized_mana", 50 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "power_armor_back_holster_meguca",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "10 h",
+  "book_learn": [ [ "recipe_maguca_hunter", 7 ] ],
+  "components":
+  [
+    [ [ "power_armor_back_holster", 1 ] ],
+    [ [ "meguca_plate", 5 ] ],
+    [ [ "crystallized_mana", 50 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  }
+
+]

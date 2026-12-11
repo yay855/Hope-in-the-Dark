@@ -66,7 +66,7 @@
     "id": "medukarepair",
     "type": "TOOL",
     "category": "tools",
-    "name": { "str": "Magical Girl/Boy Repair Kit" },
+    "name": { "str": "Magical Girl Repair Kit" },
     "looks_like": "bottle_glass",
     "description": "Despite the grandiose name, it is essentially magic glue you've produced and poured into whatever container you've found around you. Amorphous, it turns to whatever tools you need to repair something. Looks extremely hobocore instead of magical, but with some proficiency in spellcasting, you can repair your magic gears. It relies on your knowledge of magic to work, as this is magic based on pure will and feelings.",
     "weight": "100 g",

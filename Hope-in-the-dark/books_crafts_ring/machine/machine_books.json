@@ -1,0 +1,20 @@
+[
+
+  {
+  "id": "recipe_maguca_machine",
+  "type": "BOOK",
+  "copy-from": "base_book",
+  "name": { "str": "Machine Maiden Maintanance Manual", "str_pl": "Machine Maiden Maintanance Manuals" },
+  "description": "A thick and heavy paperback bound manual with detail instruction on fabrication and maintanance of an unknown cybernetic designed called the Machine Maiden.",
+  "weight": "932 g",
+  "volume": "1250 ml",
+  "price": "5000 USD",
+  "color": "white",
+  "skill": "fabrication",
+  "required_level": 6,
+  "max_level": 7,
+  "intelligence": 10,
+  "time": "60 m"
+  }
+
+]

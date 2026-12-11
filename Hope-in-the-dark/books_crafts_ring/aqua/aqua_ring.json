@@ -1,0 +1,27 @@
+[
+
+  {
+    "id": "meguca_aqua_ring",
+    "type": "ARMOR",
+    "name": { "str": "Magical Altus Aqua Ring", "str_pl": "Magical Altus Aqua Rings" },
+    "description": "Shimmering blue ring that is the embodyment of Altus Aqua.",
+    "weight": "50 g",
+    "volume": "2 ml",
+    "price": "0 USD",
+    "price_postapoc": "0 cent",
+    "material": [ "meguca_hope" ],
+    "symbol": "[",
+    "color": "light_gray",
+    "looks_like": "ring_purity",
+      "relic_data": { "passive_effects": [ {
+              "conditions": [ "WORN" ],
+              "mutations": [ "meguca_calm" ],
+              "values": [
+                  { "value": "STRENGTH_PERMANENT", "add": 0 },
+                  { "value": "DEXTERITY_PERMANENT", "add": 5 },
+                  { "value": "PERCEPTION_PERMANENT", "add": 3 },
+                  { "value": "INTELLIGENCE_PERMANENT", "add": 1 } ] } ] }
+  }
+
+
+]
