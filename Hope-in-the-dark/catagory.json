@@ -1,0 +1,11 @@
+[
+
+  {
+    "type": "recipe_category",
+    "id": "CC_MAGIC",
+    "recipe_subcategories": [
+      "CSC_ALL"
+    ]
+  }
+
+]

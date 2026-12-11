@@ -1,0 +1,26 @@
+[
+
+  {
+    "id": "meguca_pink_ring",
+    "type": "ARMOR",
+    "name": { "str": "Magical Prisma Pink Ring", "str_pl": "Magical Prisma Pink Rings" },
+    "description": "Shimmering pink ring that is the embodyment of Prisma Pink.",
+    "weight": "50 g",
+    "volume": "2 ml",
+    "price": "0 USD",
+    "price_postapoc": "0 cent",
+    "material": [ "meguca_hope" ],
+    "symbol": "[",
+    "color": "light_gray",
+    "looks_like": "ring_purity",
+      "relic_data": { "passive_effects": [ {
+              "conditions": [ "WORN" ],
+              "mutations": [ "meguca_hope" ],
+              "values": [
+                  { "value": "STRENGTH_PERMANENT", "add": 2 },
+                  { "value": "DEXTERITY_PERMANENT", "add": 2 },
+                  { "value": "PERCEPTION_PERMANENT", "add": 2 },
+                  { "value": "INTELLIGENCE_PERMANENT", "add": 2 } ] } ] }
+  }
+
+    ]

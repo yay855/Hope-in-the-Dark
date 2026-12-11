@@ -1,0 +1,37 @@
+[
+
+  {
+  "id": "recipe_maguca_red",
+  "type": "BOOK",
+  "looks_like": "child_book",
+  "copy-from": "base_book",
+  "name": { "str": "Red Rider's Notebook", "str_pl": "Red Rider's Notebooks" },
+  "description": "Notepad weathered yellow, densly filled with information about your crafts and other research.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": "5000 USD",
+  "color": "light_red",
+  "skill": "fabrication",
+  "required_level": 6,
+  "max_level": 7,
+  "intelligence": 10,
+  "time": "60 m"
+  },
+
+  {
+    "id": "redriderbook",
+    "type": "GENERIC",
+    "looks_like": "child_book",
+    "category": "spellbooks",
+    "name": { "str": "Red Rider's Research Notebook", "str_pl": "Red Rider's Research Notebooks" },
+    "//": "meduka book",
+    "description": "Notepad weathered yellow, filled with sheafs of research on the Geist Stallion.",
+    "weight": "585 g",
+    "volume": "250 ml",
+    "price": 5000,
+    "symbol": "?",
+    "color": "light_red",
+    "use_action": { "type": "learn_spell", "spells": [ "rr_horsecall", "rr_yoke" ] }
+  }
+
+]

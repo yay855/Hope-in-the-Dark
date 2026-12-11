@@ -1,0 +1,27 @@
+[
+    
+  {
+    "id": "meguca_guntrick_ring",
+    "type": "ARMOR",
+    "name": { "str": "Magical Gun Trick Ring", "str_pl": "Magical Gun Trick Rings" },
+    "description": "Shimmering black ring that is the embodyment of Gun Trick.",
+    "weight": "50 g",
+    "volume": "2 ml",
+    "price": "0 USD",
+    "price_postapoc": "0 cent",
+    "material": [ "meguca_hope" ],
+    "symbol": "[",
+    "color": "light_gray",
+    "looks_like": "ring_purity",
+      "relic_data": { "passive_effects": [ {
+              "conditions": [ "WORN" ],
+              "mutations": [ "meguca_guntrick" ],
+              "values": [
+                  { "value": "STRENGTH_PERMANENT", "add": 0 },
+                  { "value": "DEXTERITY_PERMANENT", "add": 3 },
+                  { "value": "PERCEPTION_PERMANENT", "add": 5 },
+                  { "value": "INTELLIGENCE_PERMANENT", "add": 1 } ] } ] }
+  
+  }
+
+]

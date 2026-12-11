@@ -1,0 +1,63 @@
+[
+
+  {
+  "type": "recipe",
+  "result": "altusaquabook",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "1 h",
+  "book_learn": [ [ "recipe_maguca_aqua", 7 ] ],
+  "components":
+  [
+    [ [ "paper", 60 ] ],
+    [ [ "meguca_plate", 2 ] ],
+    [ [ "crystallized_mana", 200 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "meguca_aqua_ring",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "35 h",
+  "book_learn": [ [ "recipe_maguca_aqua", 7 ] ],
+  "components":
+  [
+    [ [ "meguca_plate", 1 ] ],
+    [ [ "crystallized_mana", 300 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+    
+  {
+  "type": "recipe",
+  "result": "megucarapiergun",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "120 h",
+  "book_learn": [ [ "recipe_maguca_aqua", 7 ] ],
+  "components":
+  [
+      [
+          [ "90two", 1 ], [ "90two40", 1 ], [ "bfr", 1 ], [ "colt_python", 1 ], [ "cz75", 1 ], [ "deagle_44", 1 ], [ "fn1910", 1 ], [ "glock_17", 1 ], [ "glock_19", 1 ], [ "glock_20", 1 ], [ "glock_21", 1 ], [ "glock_22", 1 ],
+          [ "glock_31", 1 ], [ "hi_power_40", 1 ], [ "hi_power_9mm", 1 ], [ "hptc9", 1 ], [ "hptcf380", 1 ], [ "hptjcp", 1 ], [ "hptjhp", 1 ], [ "j22", 1 ], [ "kp32", 1 ], [ "kp3at", 1 ],
+          [ "kpf9", 1 ], [ "m1911", 1 ], [ "m9", 1 ], [ "model_10_revolver", 1 ], [ "p226_357sig", 1 ], [ "p320_357sig", 1 ], [ "px4_40", 1 ], [ "px4", 1 ], [ "ruger_lcr_22", 1 ], [ "ruger_lcr_38", 1 ],
+          [ "ruger_redhawk", 1 ], [ "rugerlcp", 1 ], [ "sig_mosquito", 1 ], [ "sw_22", 1 ], [ "sw_610", 1 ], [ "sw_619", 1 ], [ "sw629", 1 ], [ "taurus_judge", 1 ], [ "taurus_spectrum", 1 ], [ "usp_45", 1 ],
+          [ "usp_9mm", 1 ], [ "walther_ccp", 1 ], [ "walther_p22", 1 ], [ "walther_p38", 1 ], [ "walther_ppk", 1 ], [ "walther_ppq_40", 1 ], [ "walther_ppq_45", 1 ], [ "walther_ppq_9mm", 1 ]
+      ],
+    [ [ "rapier", 1 ] ],
+    [ [ "meguca_plate", 20 ] ],
+    [ [ "crystallized_mana", 100 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  }
+
+]

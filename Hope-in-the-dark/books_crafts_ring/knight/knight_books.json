@@ -1,0 +1,20 @@
+[
+
+  {
+  "id": "recipe_maguca_knight",
+  "type": "BOOK",
+  "copy-from": "base_book",
+  "name": { "str": "Armored Knight Combat Manual", "str_pl": "Armored Knight Combat Manuals" },
+  "description": "A plain paperback book with information on how to build and fight using an enigmatic shield.",
+  "weight": "932 g",
+  "volume": "1250 ml",
+  "price": "5000 USD",
+  "color": "white",
+  "skill": "fabrication",
+  "required_level": 6,
+  "max_level": 7,
+  "intelligence": 10,
+  "time": "60 m"
+  }
+
+]

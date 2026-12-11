@@ -1,0 +1,47 @@
+[
+
+  {
+  "id": "recipe_maguca_crush",
+  "type": "BOOK",
+  "looks_like": "child_book",
+  "copy-from": "base_book",
+  "name": { "str": "Crush Cream Diary", "str_pl": "Crush Cream Diaries" },
+  "description": "A scrappy looking book filled with doodles, pasted comic pictures, and small cutouts of cartoon characters in various cool poses. It contains info about your crafts and training material.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": "5000 USD",
+  "color": "light_red",
+  "skill": "fabrication",
+  "required_level": 6,
+  "max_level": 7,
+  "intelligence": 10,
+  "time": "60 m"
+  },
+
+  {
+    "id": "manual_style_ccrider",
+    "copy-from": "book_martial",
+    "looks_like": "manual_karate",
+    "type": "GENERIC",
+    "name": { "str_sp": "Masked Rider C.C Special" },
+    "description": "This book contains depictions of a Magical Girls fighting style.",
+    "book_data": { "martial_art": "style_ccrider" }
+  },
+    
+  {
+  "id": "crushcreambook",
+  "type": "GENERIC",
+  "looks_like": "child_book",
+  "category": "spellbooks",
+  "name": { "str": "Crush Cream Training Diary", "str_pl": "Crush Cream Training Diaries" },
+  "//": "meduka book",
+  "description": "A scrappy looking book filled with doodles, pasted comic pictures, and small cutouts of cartoon characters in various cool poses. Use to practice your abilities.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": 5000,
+  "symbol": "?",
+  "color": "light_red",
+  "use_action": { "type": "learn_spell", "spells": [ "transformmegucafeeling", "cc_spell4" ] }
+  }
+
+]
