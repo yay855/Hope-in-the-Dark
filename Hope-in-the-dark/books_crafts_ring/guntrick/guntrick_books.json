@@ -1,0 +1,37 @@
+[
+
+  {
+  "id": "recipe_maguca_guntrick",
+  "type": "BOOK",
+  "looks_like": "child_book",
+  "copy-from": "base_book",
+  "name": { "str": "Gun Trick's Notes", "str_pl": "Gun Trick's Notes" },
+  "description": "A small notepad covered in burn marks and black stains. It contains information on the design details of magical firearms and shooting techniques.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": "5000 USD",
+  "color": "light_red",
+  "skill": "fabrication",
+  "required_level": 6,
+  "max_level": 7,
+  "intelligence": 10,
+  "time": "60 m"
+  },
+
+  {
+  "id": "guntrickbook",
+  "type": "GENERIC",
+  "looks_like": "child_book",
+  "category": "spellbooks",
+  "name": { "str": "Gun Trick's Training Notes", "str_pl": "Gun Trick's Training Notes" },
+  "//": "meduka book",
+  "description": "A small notepad covered in small burn marks and black stains.  It seems to contain some details on magic ammunition and how to convert mundane firearms to use it.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": 5000,
+  "symbol": "?",
+  "color": "light_red",
+  "use_action": { "type": "learn_spell", "spells": [ "guntrick_ammospecial", "guntrick_ammofire", "guntrick_ammoblast", "guntrick_ammolast" ] }
+  }
+
+]

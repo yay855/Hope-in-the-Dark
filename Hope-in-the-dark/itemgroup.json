@@ -1,0 +1,35 @@
+[
+
+  {
+    "type": "item_group",
+    "id": "lab_bookshelves",
+    "items": [
+      [ "recipe_maguca_machine", 3 ],
+      [ "recipe_maguca_hunter", 3 ]
+    ]
+  },
+
+  {
+    "id": "kids_books",
+    "type": "item_group",
+    "subtype": "distribution",
+    "items": [
+      [ "recipe_maguca", 3 ],
+      [ "recipe_maguca_pink", 3 ],
+      [ "recipe_maguca_aqua", 3 ],
+      [ "recipe_maguca_crush", 3 ],
+      [ "recipe_maguca_red", 3 ]
+    ]
+  },
+
+  {
+    "type": "item_group",
+    "id": "book_military",
+    "items": [
+        [ "recipe_maguca_guntrick", 5 ],
+        [ "recipe_maguca_knight", 5 ]
+    ]
+
+  }
+    
+]

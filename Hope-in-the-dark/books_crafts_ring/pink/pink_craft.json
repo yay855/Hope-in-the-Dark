@@ -1,0 +1,57 @@
+[
+    
+  {
+  "type": "recipe",
+  "result": "prismpinkbook",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "1 h",
+  "book_learn": [ [ "recipe_maguca_pink", 7 ] ],
+  "components":
+  [
+    [ [ "paper", 60 ] ],
+    [ [ "meguca_plate", 2 ] ],
+    [ [ "crystallized_mana", 200 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+  {
+  "type": "recipe",
+  "result": "meguca_pink_ring",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "35 h",
+  "book_learn": [ [ "recipe_maguca_pink", 7 ] ],
+  "components":
+  [
+    [ [ "meguca_plate", 1 ] ],
+    [ [ "crystallized_mana", 300 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  },
+
+    
+  {
+  "type": "recipe",
+  "result": "megucahopewand",
+  "category": "CC_MAGIC",
+  "skill_used": "fabrication",
+  "skills_required": [ "fabrication", 6 ],
+  "difficulty": 9,
+  "time": "120 h",
+  "book_learn": [ [ "recipe_maguca_pink", 7 ] ],
+  "components":
+  [
+    [ [ "q_staff", 1 ] ],
+    [ [ "meguca_plate", 20 ] ],
+    [ [ "crystallized_mana", 100 ] ]
+  ],
+  "flags": [ "SECRET" ]
+  }
+
+    ]

@@ -14,7 +14,6 @@
       { "id": "altus_aqua_crystal", "level": 1 },
       { "id": "meguca_repairplate", "level": 1 }
     ],
-    "traits": [ "meguca_hope" ],
     "skills": [ { "level": 3, "name": "spellcraft" }, { "level": 2, "name": "dodge" } ],
     "items": {
       "both": {
@@ -28,6 +27,7 @@
           "prismpinkbook",
           "megucahopewand",
           "smart_phone",
+          "meguca_pink_ring",
           "medukarepair"
         ]
       },
@@ -51,7 +51,6 @@
       { "id": "aa_spell4", "level": 1 }
     ],
     "skills": [ { "level": 2, "name": "spellcraft" }, { "level": 2, "name": "pistol" }, { "level": 2, "name": "dodge" } ],
-    "traits": [ "meguca_calm" ],
     "items": {
       "both": {
         "items": [
@@ -64,6 +63,7 @@
           "altusaquabook",
           "megucarapiergun",
           "smart_phone",
+          "meguca_aqua_ring",
           "medukarepair"
         ]
       },
@@ -84,7 +84,6 @@
       { "id": "altus_aqua_crystal", "level": 1 }
     ],
     "skills": [ { "level": 2, "name": "unarmed" }, { "level": 2, "name": "melee" }, { "level": 2, "name": "dodge" } ],
-    "traits": [ "meguca_feeling" ],
     "vehicle": "motorcycle_sidecart",
     "items": {
       "both": {
@@ -98,6 +97,8 @@
           "crushcreambook",
           "megucafeelingknuckles",
           "smart_phone",
+          "meguca_crush_ring",
+          "manual_style_ccrider",
           "medukarepair"
         ]
       },
@@ -120,10 +121,9 @@
       { "id": "meguca_repairplate", "level": 1 }
     ],
     "skills": [ { "level": 2, "name": "gun" }, { "level": 2, "name": "pistol" }, { "level": 2, "name": "dodge" } ],
-    "traits": [ "meguca_guntrick" ],
     "items": {
       "both": {
-        "items": [ "tshirt", "socks", "boots", "ZSG", "backpack", "wristwatch", "smart_phone", "medukarepair" ],
+        "items": [ "tshirt", "socks", "boots", "ZSG", "backpack", "wristwatch", "smart_phone", "meguca_guntrick_ring", "medukarepair" ],
         "entries": [
           { "item": "ear_plugs", "custom-flags": [ "no_auto_equip" ] },
           { "item": "guntrickponcho", "ammo-item": "45colt_jhp", "charges": 50 },
@@ -142,10 +142,9 @@
     "points": 3,
     "spells": [ { "id": "altus_aqua_crystal", "level": 1 }, { "id": "meguca_repairplate", "level": 1 } ],
     "skills": [ { "level": 2, "name": "gun" }, { "level": 2, "name": "melee" }, { "level": 2, "name": "dodge" } ],
-    "traits": [ "meguca_panzerritter" ],
     "items": {
       "both": {
-        "items": [ "tshirt", "socks", "sneakers", "ZSG", "backpack", "wristwatch", "smart_phone", "pr_shield", "medukarepair" ]
+      "items": [ "tshirt", "socks", "sneakers", "ZSG", "backpack", "wristwatch", "smart_phone", "pr_shield", "meguca_knight_ring", "medukarepair" ]
       },
       "male": [ "pants", "boxer_shorts" ],
       "female": [ "skirt", "corset", "panties" ]
@@ -191,8 +190,7 @@
     "name": "Magical Blast Burgundy",
     "description": "You have dreamt of iron clad heroes all your life. Striving to make one yourself, you even augmented yourself for that moment. But, it was only shortly after the cataclysm happened that you suddenly and fervently starting clashing together parts. As if driven by divine will and pure instincts, you tooled together the Beowulf.",
     "points": 8,
-    "traits": [ "meguca_dragonslayer" ],
-    "CBMs": [ "bio_ups", "bio_metabolics", "bio_tools", "bio_power_armor_interface" ],
+    "CBMs": [ "bio_ups", "bio_metabolics", "bio_tools", "bio_power_storage", "bio_power_armor_interface" ],
     "spells": [ { "id": "altus_aqua_crystal", "level": 1 }, { "id": "meguca_repairplate", "level": 1 } ],
     "skills": [ { "level": 2, "name": "spellcraft" }, { "level": 3, "name": "mechanics" }, { "level": 2, "name": "fabrication" } ],
     "items": {
@@ -204,6 +202,8 @@
           "power_armor_back_holster_meguca",
           "zweihander_meguca",
           "plasma_gun_meguca",
+          "meguca_hunter_ring",
+          "manual_style_dragonslayer",
           "medukarepair"
         ]
       }

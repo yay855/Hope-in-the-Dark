@@ -1,0 +1,37 @@
+[
+
+  {
+  "id": "recipe_maguca_pink",
+  "type": "BOOK",
+  "looks_like": "child_book",
+  "copy-from": "base_book",
+  "name": { "str": "Prism Pink Diary", "str_pl": "Prism Pink Diaries" },
+  "description": "An unassuming notebook filled with doodles, random thoughts, and small depictions of your crafts and training material.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": "5000 USD",
+  "color": "light_red",
+  "skill": "fabrication",
+  "required_level": 6,
+  "max_level": 7,
+  "intelligence": 10,
+  "time": "60 m"
+  },
+
+  {
+  "id": "prismpinkbook",
+  "type": "GENERIC",
+  "looks_like": "child_book",
+  "category": "spellbooks",
+  "name": { "str": "Prism Pink Training Diary", "str_pl": "Prism Pink Training Diaries" },
+  "//": "meduka book",
+  "description": "An unassuming notebook filled with doodles, random thoughts, and small depictions of your abilities. Use to practice your abilities.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": 5000,
+  "symbol": "?",
+  "color": "light_red",
+      "use_action": { "type": "learn_spell", "spells": [ "transformmegucahope", "ph_spell1", "ph_spell2", "ph_spell3", "ph_spell4" ] }
+  }
+
+    ]

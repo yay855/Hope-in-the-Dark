@@ -7,7 +7,6 @@
     "description": "Hope beyond hope. Despair will never prevail as long as you still live. Prisma Pink, Engage! Enhances your overall abilities slightly in a balanced fashion. ",
     "starting_trait": false,
     "armor": [ { "parts": "ALL", "physical": 5 } ],
-    "passive_mods": { "dex_mod": 2, "str_mod": 2, "per_mod": 2, "int_mod": 2 },
     "mana_regen_multiplier": 2.0
   },
   {
@@ -22,7 +21,6 @@
     "description": "The iron will of humanity, the blade of light shall pierce through the dark. Altus Aqua, ready! Enhances your overall abilities slightly, favouring speed.",
     "starting_trait": false,
     "armor": [ { "parts": "ALL", "physical": 3 } ],
-    "passive_mods": { "dex_mod": 5, "str_mod": 0, "per_mod": 3, "int_mod": 1 },
     "mana_multiplier": 1.5
   },
   {
@@ -37,7 +35,6 @@
     "description": "Justice! Strength! The weak will not be trampled anymore! Crush Cream, Transform! Enhances your overall abilities slightly, favouring strength.",
     "starting_trait": false,
     "armor": [ { "parts": "ALL", "physical": 7 } ],
-    "passive_mods": { "dex_mod": 3, "str_mod": 5, "per_mod": 1, "int_mod": 0 },
     "initial_ma_styles": [ "style_ccrider" ],
     "attacks": [
       {
@@ -124,12 +121,12 @@
     "description": "When it comes to problems, you prefer using your guns to deal with them. Magic just makes it go faster.",
     "starting_trait": false,
     "armor": [ { "parts": "ALL", "physical": 5 } ],
-    "passive_mods": { "dex_mod": 3, "str_mod": 0, "per_mod": 5, "int_mod": 1 }
   },
   {
     "type": "overlay_order",
     "overlay_ordering": [ { "id": [ "meguca_guntrick" ], "order": 1700 } ]
   },
+
   {
     "type": "mutation",
     "id": "meguca_panzerritter",
@@ -138,7 +135,6 @@
     "description": "Magic beams? Transformations? No, your magic lies within infusing items. Subtle but just as effective.",
     "starting_trait": false,
     "armor": [ { "parts": "ALL", "physical": 3 } ],
-    "passive_mods": { "dex_mod": 1, "str_mod": 1, "per_mod": 1, "int_mod": 1 },
     "encumbrance_always": [
       [ "torso", -50 ],
       [ "head", -25 ],
@@ -164,7 +160,6 @@
     "description": "In the face of despair, you never retreat! Even if your weapons break, your body and will prevails! While you have some minor enhancements, your stamina seems to be boundless.",
     "starting_trait": false,
     "armor": [ { "parts": "ALL", "physical": 1 } ],
-    "passive_mods": { "dex_mod": 1, "str_mod": 1, "per_mod": 1, "int_mod": 1 },
     "initial_ma_styles": [ "style_dragonslayer" ],
     "stamina_regen_modifier": 4.5,
     "max_stamina_modifier": 4.5

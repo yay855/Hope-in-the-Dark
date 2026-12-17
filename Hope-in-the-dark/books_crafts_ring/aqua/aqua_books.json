@@ -1,0 +1,40 @@
+[
+
+  {
+  "id": "recipe_maguca_aqua",
+  "type": "BOOK",
+  "looks_like": "child_book",
+  "copy-from": "base_book",
+  "name": { "str": "Altus Aqua Diary", "str_pl": "Altus Aqua Diaries" },
+  "description": "An expensive looking notebook, bound in supple leather, and a myriad of colourful bookmarks. It mostly functions as your diary, but also contains info about your crafts and training material.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": "5000 USD",
+  "color": "light_red",
+  "skill": "fabrication",
+  "required_level": 6,
+  "max_level": 7,
+  "intelligence": 10,
+  "time": "60 m"
+  },
+
+  {
+  "id": "altusaquabook",
+  "type": "GENERIC",
+  "looks_like": "child_book",
+  "category": "spellbooks",
+  "name": { "str": "Altus Aqua Training Diary", "str_pl": "Altus Aqua Training Diaries" },
+  "//": "meduka book",
+  "description": "An expensive looking notebook, bound in supple leather, and a myriad of colourful bookmarks. It mostly functions as your diary, but also contains info about your abilities and the ways you have improved them. Use to practice your abilities.",
+  "weight": "585 g",
+  "volume": "250 ml",
+  "price": 5000,
+  "symbol": "?",
+  "color": "light_red",
+  "use_action": {
+      "type": "learn_spell",
+      "spells": [ "transformmegucacalm", "aa_spell1", "aa_spell2", "aa_spell3", "aa_spell4" ]
+    }
+  }
+
+]
